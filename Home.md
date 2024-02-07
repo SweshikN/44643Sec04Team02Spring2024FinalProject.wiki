@@ -10,5 +10,7 @@ Sneha Kancharla: Responsible for Back-end design including Backend infrastructur
 
 Kaushik Ram Koteshwar Venna: Responsible for Data Base management and design and Implementation of CRUD Operations.
 
+For sprint 02 we have done with Ui prototype by drawing the layout regarding our application.
+
 
 

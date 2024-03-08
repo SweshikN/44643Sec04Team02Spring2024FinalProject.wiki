@@ -137,6 +137,6 @@ https://github.com/SweshikN/44643Sec04Team02Spring2024FinalProject/assets/142836
 
 Sprint 03 Created 2 screens by adding 2 view controllers first page and login page
 
-Sprint 04 Added navigation controller and added one more screen and created UI part
+Sprint 04 Added navigation controller and added one more screen and created UI part also added one more page using segue and creating UI part in it
 
 

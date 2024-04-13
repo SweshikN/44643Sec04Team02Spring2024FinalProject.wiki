@@ -156,5 +156,7 @@ We've begun implementing the logical part of our application. we've created a Sp
 
 Work Breakdown Structure:
 
+Swewshik Rao: added required connections for GiveRide Page, Kaushik Ram Koteshwar Venna: Added 2 new cocotouch classes and connected them to view controllers .Added functionality to the bookrideVC, made some changes in ui design and added action to the ride page. Sneha Kancharla: implemented basic logic in signup page and bookride page and created SplashVC page and cocotouch class to it and given outlet connections.Also implemented logic in login page.
+
 
 

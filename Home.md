@@ -147,3 +147,14 @@ Sweshik Rao Nemarukommula:Added ride booking page for the project.
 Sneha Kancharla:Made the Required design of the UI.
 Kaushik Ram Koteshwar Venna:Added required images and classes to the  project.
 
+
+Sprint 06
+
+
+We've begun implementing the logical part of our application. we've created a SplashViewController, which serves as the initial page users see when they open the app. Additionally, we've created two more view controllers using CocoaTouch classes. We've added the necessary functionalities to these classes and established the required connections to the GiveRide page and BookRide page.
+
+
+Work Breakdown Structure:
+
+
+
